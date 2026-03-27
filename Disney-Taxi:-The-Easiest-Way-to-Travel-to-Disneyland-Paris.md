@@ -11,6 +11,7 @@ Unlike public transit options that require multiple connections, a Disney Taxi o
 ![alt](https://www.pariseaglecab.com/assets/upload/booking/cx810v0bb6.jpg)
 
 **Benefits of Using a Disney Taxi**
+
 **1. Comfortable and Stress-Free Travel**
 
 One of the biggest advantages of using a Disney Taxi is comfort. After a long flight or a full day exploring the park, a private taxi allows you to relax while a professional driver handles the journey.
